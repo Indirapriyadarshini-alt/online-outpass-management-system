@@ -1,0 +1,8 @@
+indira,25885A0553,shopping,10 am,6 pm,Approved
+srinidhi,25885A0567,shopping,10 am ,4 pm,Rejected
+hari priya,25885A0552,health checkup,10 am,4 pm,Approved
+hari priya,25885A0552,health checkup,10 am,4 pm,Pending
+harshitha,22161-cs-015,marraiage,11,4,Rejected
+raja,17,books shopping,7am,6pm,Approved
+raja,17,books shopping,7am,6pm,Approved
+nynikaa,25,shopping,12 am,4 pm,Approved
